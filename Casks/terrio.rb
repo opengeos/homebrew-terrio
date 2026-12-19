@@ -3,11 +3,11 @@ cask "terrio" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "apple-darwin", linux: "unknown-linux-musl"
 
-  version "0.14.2"
-  sha256 arm:          "ebd6e9a1eb83128b53b00c89984f73a8db64d0b41417fda340b40c7e93a13232",
-         intel:        "018c1dd2747d3defc21de7959bff8b22d5bec440276bf4509ea0d0b0c7370095",
-         arm64_linux:  "f6e7c5b606419c8fc8e154ce4f952cb6974eef519674d39006d16a38f32ef493",
-         x86_64_linux: "992d2e9a98db50b06d19a447875224fc774b63133a2acaf1752de7af8eb64e18"
+  version "0.15.0"
+  sha256 arm:          "455f8fabe16fa07cd6fb7cf1938b2727b4b9df2f06cb1786a4243f16565a7310",
+         intel:        "007a8cd551405bc905c9bc4ea462f95e6886baac709b37345eae81effa9a2b87",
+         arm64_linux:  "8a7ff59ed78828fc7c505c36e8a1d674bc1372b3fc788775772ab00655da2a74",
+         x86_64_linux: "8c787b555c12b94fd822f143c3ed460fb72afe3e1a0a5dd0367214bbef512451"
 
   url "https://github.com/opengeos/terrio/releases/download/v#{version}/terrio-cli-v#{version}-#{arch}-#{os}.tar.gz"
   name "Terrio"
